@@ -1,0 +1,15 @@
+step-1:
+    Load the dataset
+    Clean the dataset
+    Feature Engineering
+    Encoding
+    Model using
+    Training and Testing
+Step-2:
+    dashboard_layouts.py
+    #craeting Dashboards
+    # layouts
+Step-3:
+    dashboard_callbacks.py
+Step-4:
+    app.py
